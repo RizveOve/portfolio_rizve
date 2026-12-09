@@ -67,6 +67,17 @@
   font-size: 0.95rem;
 }
 
+.project-badge {
+  display: inline-block;
+  margin: 0 0 8px;
+  padding: 4px 10px;
+  border-radius: 999px;
+  background: #4f46e5;
+  color: #fff;
+  font-size: 0.8rem;
+  font-weight: 700;
+}
+
 .project-summary {
   margin: 0 0 8px;
   color: #4f46e5;
@@ -106,7 +117,8 @@
 .project-actions {
   display: flex;
   gap: 10px;
-  margin-top: 14px;
+  margin-top: auto;
+  padding-top: 14px;
 }
 
 .project-link {

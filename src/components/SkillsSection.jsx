@@ -30,8 +30,12 @@ const skillGroups = [
     items: ['Cypress', 'TDD', 'unit/integration/E2E testing', 'Postman'],
   },
   {
-    title: 'Systems',
-    items: ['Linux', 'distributed systems', 'networking (DNS, load balancing)'],
+    title: 'Data Center & Infrastructure',
+    items: ['Rack & stack', 'server, storage & network hardware', 'structured copper & fibre cabling', 'hardware troubleshooting (disks, PSUs, memory)', 'vendor RMAs', 'remote hands', 'incident response', 'ticketing & monitoring alerts', 'technical documentation'],
+  },
+  {
+    title: 'Systems & Networking',
+    items: ['Linux', 'Windows', 'macOS', 'distributed systems', 'DNS & DHCP', 'load balancing', 'switches, routers & firewalls', 'Wi-Fi'],
   },
 ]
 

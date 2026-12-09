@@ -11,60 +11,99 @@ function ExperienceSection() {
       <div className="experience-list">
         <article className="experience-card">
           <div className="experience-meta">
-            <h3>Founder & Digital Consultant — <a href="https://vev-kraft.no" target="_blank" rel="noreferrer">VevKraft</a>, Oslo</h3>
-            <span>Present</span>
+            <h3>Data Center Engineer — Dell Technologies, Norway</h3>
+            <span>Dec 2026 – Present</span>
           </div>
           <ul>
-            <li>Advise SMEs on practical AI integration, translating business needs into secure, maintainable solution designs.</li>
-            <li>Deliver web development, cloud migration and AI integration end-to-end, from architecture decisions through ongoing operation.</li>
-            <li>Built an agent-based automation workflow where scheduled AI agents plan and commit daily work across four GitHub repositories.</li>
+            <li>Work on-site as a data center engineer, supporting server, storage and network infrastructure.</li>
+            <li>Handle hands-on hardware operations, incident response and documentation in a production data center environment.</li>
+            <li>Follow site standards and documented procedures to keep infrastructure reliable, well-labelled and traceable.</li>
           </ul>
         </article>
 
         <article className="experience-card">
           <div className="experience-meta">
-            <h3>Software Engineering Intern — Nordic Digi Solutions, Norway</h3>
-            <span>Dec 2025 – May 2026</span>
+            <h3>Founder & CTO — <a href="https://vev-kraft.no" target="_blank" rel="noreferrer">VevKraft</a>, Oslo</h3>
+            <span>Oct 2026 – Present</span>
           </div>
           <ul>
-            <li>Developed and shipped user-focused application features in a production environment, emphasizing scalability, performance, and iterative improvement.</li>
-            <li>Applied AI-assisted development workflows and modern tooling to improve code quality and delivery efficiency.</li>
-            <li>Containerized backend services using Docker to improve environment consistency across development and production.</li>
+            <li>Founded VevKraft, an Oslo-based software consultancy specialising in accessibility and applied AI for small and medium-sized businesses.</li>
+            <li>Lead all technical work: architecture, development, cloud infrastructure, AI integration, accessibility conformance, testing and deployment.</li>
+            <li>Advise clients on practical AI adoption and accessible design, turning business needs into secure, maintainable solutions.</li>
           </ul>
         </article>
 
         <article className="experience-card">
           <div className="experience-meta">
-            <h3>Web Developer — Money Guard Ltd., Bangladesh</h3>
-            <span>Jan 2022 – Jun 2022</span>
+            <h3>Data Center Engineer — AA Consultant Group, Norway</h3>
+            <span>Nov 2025 – Nov 2026</span>
           </div>
           <ul>
-            <li>Developed user-centered features for a cloud-integrated application, improving user engagement by 20% through iterative enhancements.</li>
-            <li>Designed RESTful APIs and integrated backend services supporting scalable data processing.</li>
-            <li>Collaborated cross-functionally with product managers and designers; participated in agile sprints, code reviews, and CI/CD workflows.</li>
+            <li>Racked and stacked servers, storage and network equipment according to site standards and documented layouts.</li>
+            <li>Installed and maintained structured copper and fibre cabling, including patching and labelling.</li>
+            <li>Diagnosed and replaced failed hardware components (disks, power supplies, memory) and managed vendor RMAs.</li>
+            <li>Responded to monitoring alerts and tickets as on-site remote hands, troubleshooting incidents and documenting every resolution.</li>
           </ul>
         </article>
 
         <article className="experience-card">
           <div className="experience-meta">
-            <h3>Junior Web Developer — InfoSystem Solutions Ltd., Bangladesh</h3>
-            <span>Jun 2020 – Sep 2021</span>
+            <h3>IT Network Freelancer — Nordic Digi Solutions, Norway</h3>
+            <span>Jul 2025 – Oct 2025 · Freelance</span>
           </div>
           <ul>
-            <li>Developed application features using JavaScript, Node.js, and MySQL in a client-facing environment.</li>
-            <li>Implemented and consumed RESTful backend APIs, ensuring reliable data flow between frontend and backend.</li>
-            <li>Collaborated with senior engineers and stakeholders on requirement translation and system design decisions.</li>
+            <li>Installed and configured network equipment, including switches, routers, firewalls and Wi-Fi access points.</li>
+            <li>Diagnosed and resolved connectivity, DNS/DHCP and performance issues for users and office networks.</li>
+            <li>Monitored network health, handled support tickets and documented network layouts and configurations.</li>
           </ul>
         </article>
 
         <article className="experience-card">
           <div className="experience-meta">
-            <h3>Service Employee (Servicemedarbeider) — Fly Chicken, Norway</h3>
-            <span>Part-time</span>
+            <h3>Freelance IT Support — Self-employed, Oslo</h3>
+            <span>Aug 2022 – Jul 2025 · Part-time</span>
+          </div>
+          <ul>
+            <li>Delivered first- and second-line support for small businesses and private clients alongside full-time master's studies, both on-site in the Oslo area and remotely.</li>
+            <li>Troubleshot hardware, software and connectivity issues on Windows, macOS and mobile devices, including printers, Wi-Fi and office networks.</li>
+            <li>Installed and configured operating systems, applications, email and backups; set up new devices and migrated user data.</li>
+          </ul>
+        </article>
+
+        <article className="experience-card">
+          <div className="experience-meta">
+            <h3>Service Employee (Servicemedarbeider) — Fly Chicken, Oslo</h3>
+            <span>Oct 2022 – Aug 2026 · Part-time</span>
           </div>
           <ul>
             <li>Customer service role in a fast-paced, communication-centric environment — handling orders, resolving customer needs directly, and keeping service flow running under shifting priorities.</li>
-            <li>Gained first-hand insight into how digital ordering systems and reliable information flow shape the customer experience — perspective applied directly to building user-facing products.</li>
+            <li>Strengthened communication and teamwork skills through daily collaboration in a busy team.</li>
+            <li>Kept service quality consistent during peak hours by coordinating closely with colleagues.</li>
+          </ul>
+        </article>
+
+        <article className="experience-card">
+          <div className="experience-meta">
+            <h3>Web Programmer — Money Guard Ltd., Bangladesh</h3>
+            <span>Jan 2022 – Jun 2022</span>
+          </div>
+          <ul>
+            <li>Built and maintained features for a cloud-integrated financial application, improving user engagement by 20% through data-driven iteration.</li>
+            <li>Designed and integrated RESTful APIs supporting scalable business data processing and client-server communication.</li>
+            <li>Participated in agile sprints and CI/CD pipelines to maintain code quality and enable continuous delivery.</li>
+          </ul>
+        </article>
+
+        <article className="experience-card">
+          <div className="experience-meta">
+            <h3>Junior Software Engineer — Infosystem Solutions Limited, Bangladesh</h3>
+            <span>Jun 2020 – Sep 2021</span>
+          </div>
+          <ul>
+            <li>Researched, designed, implemented and maintained software programs, and tested and evaluated new ones.</li>
+            <li>Wrote and implemented efficient code, and maintained and upgraded existing systems.</li>
+            <li>Maintained and updated websites, worked with graphics and other designers, and monitored website traffic.</li>
+            <li>Trained users and collected customer evaluations.</li>
           </ul>
         </article>
       </div>
