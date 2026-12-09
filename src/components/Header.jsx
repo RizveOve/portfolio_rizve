@@ -60,14 +60,13 @@ function Header() {
 
       <div className="hero">
         <div className="hero-copy">
-          <p className="eyebrow">Software Developer · Oslo, Norway</p>
+          <p className="eyebrow">Data Center Engineer · Full-Stack Developer · Oslo, Norway</p>
           <h1>Rizve Hasan</h1>
           <p className="hero-text">
-            full-stack developer with an MSc in Informatics from the University of Oslo,
-            specializing in modern web applications, component-based architecture, and
-            accessibility (WCAG). Experienced in building scalable solutions with React
-            and TypeScript, integrating cloud services, and working in agile,
-            DevOps-oriented teams.
+            Data center engineer at Dell Technologies and founder of VevKraft, with an MSc in
+            Informatics from the University of Oslo. I support server, storage and network
+            infrastructure on-site, and build accessible web applications with React and
+            TypeScript, cloud services and applied AI.
           </p>
 
           <div className="hero-actions">
@@ -83,9 +82,9 @@ function Header() {
         <div className="hero-card">
           <img src={heroImg} alt="Rizve Hasan" />
           <div className="card-content">
-            <p className="card-label">Available for</p>
-            <h2>Code, cloud & AI</h2>
-            <p>Modern web development, cloud solutions, AI integration, and accessible digital experiences.</p>
+            <p className="card-label">What I do</p>
+            <h2>From racks to cloud</h2>
+            <p>Data center operations, modern web development, cloud solutions, AI integration, and accessible digital experiences.</p>
           </div>
         </div>
       </div>
