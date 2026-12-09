@@ -60,7 +60,7 @@ function Header() {
 
       <div className="hero">
         <div className="hero-copy">
-          <p className="eyebrow">Data Center Engineer · Full-Stack Developer · Oslo, Norway</p>
+          <p className="eyebrow">Data Center Engineer · Full-Stack Developer</p>
           <h1>Rizve Hasan</h1>
           <p className="hero-text">
             Data center engineer at Dell Technologies and founder of VevKraft, with an MSc in
